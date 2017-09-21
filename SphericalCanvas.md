@@ -1,5 +1,3 @@
-# SphericalCanvas
-
 A vector drawing tool that allows the user to create art on a spherical canvas, similar to a [photo sphere](https://en.wikipedia.org/wiki/VR_photography).
 
 Initially the goal is a simple pen / pencil tool with uniform line thickness. Emphasis in early development will be on refining the appearance of the pen line to create a simple, pleasant, hand-penned look. Support for variable line thickness and other brush types is not in the scope of the first phase, and may not get any of my attention.
